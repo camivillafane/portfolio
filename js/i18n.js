@@ -85,6 +85,7 @@ window.I18N_EN = {
   "projects.stack": "How it's built",
   "projects.stackLabel": "Appointar tech stack",
   "projects.stackJwt": "JWT authentication",
+  "projects.shotAlt": "Appointar's home page: online appointment booking for businesses",
   "projects.visit": "Visit appointar.com",
   "projects.more": "More projects and code on my GitHub.",
   "projects.moreCta": "View GitHub",

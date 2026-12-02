@@ -376,7 +376,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
   -webkit-mask-image: linear-gradient(180deg, #000, transparent 70%);
   mask-image: linear-gradient(180deg, #000, transparent 70%);
 }
-.feature-inner { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(40px, 6vw, 90px); align-items: center; }
+.feature-inner { display: grid; grid-template-columns: .95fr 1.3fr; gap: clamp(40px, 6vw, 90px); align-items: center; }
 .feature-kicker { display: inline-flex; align-items: center; gap: 10px; color: rgba(242,238,234,.75); text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; }
 .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(54,54,241,.3); }
 .feature-title { margin-top: 18px; font-size: clamp(3.2rem, 8vw, 6.4rem); font-weight: 700; letter-spacing: -.05em; line-height: .9; }
@@ -403,6 +403,8 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
 .mock-dots { display: flex; gap: 6px; }
 .mock-dots i { width: 9px; height: 9px; border-radius: 50%; background: #D5CFC5; }
 .mock-url { flex: 1; max-width: 220px; margin-inline: auto; text-align: center; padding: 5px 10px; border-radius: 8px; background: #FBF9F5; color: var(--muted); font-size: .7rem; }
+.mock-shot { display: block; background: #fff; }
+.mock-shot img { width: 100%; height: auto; }
 .mock-body { display: grid; grid-template-columns: 56px 1fr; min-height: 290px; }
 .mock-side { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 16px 0; border-right: 1px solid var(--line); }
 .mock-logo { width: 26px; height: 26px; border-radius: 8px; background: var(--grad); margin-bottom: 8px; }
@@ -636,7 +638,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
   .feature-visual { padding: 24px 0 44px; }
   .fc-pay { left: -4px; bottom: 0; }
   .fc-points { right: -4px; top: auto; bottom: 0; }
-  .fc-pay { bottom: 64px; }
+  .float-card { display: none; }
   .mock-body { min-height: 230px; }
   .slot { height: 30px; }
   .hero-cta .btn { flex: 1 1 auto; justify-content: center; }

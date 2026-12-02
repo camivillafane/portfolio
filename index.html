@@ -350,41 +350,25 @@
             </div>
           </div>
 
-          <!-- Ilustración del producto (hecha en HTML/CSS, no es una captura) -->
-          <div class="feature-visual reveal" aria-hidden="true">
+          <!-- Captura real de appointar.com dentro de un marco de navegador -->
+          <div class="feature-visual reveal">
             <div class="mock">
               <div class="mock-bar">
                 <span class="mock-dots"><i></i><i></i><i></i></span>
                 <span class="mock-url mono">appointar.com</span>
               </div>
-              <div class="mock-body">
-                <aside class="mock-side">
-                  <span class="mock-logo"></span>
-                  <span class="mock-nav is-active"></span>
-                  <span class="mock-nav"></span>
-                  <span class="mock-nav"></span>
-                  <span class="mock-nav"></span>
-                </aside>
-                <div class="mock-main">
-                  <div class="mock-head">
-                    <span class="mock-h" data-i18n="mock.agenda">Agenda</span>
-                    <span class="mock-pill" data-i18n="mock.week">Esta semana</span>
-                  </div>
-                  <div class="mock-cal">
-                    <span class="d" data-i18n="mock.mon">L</span><span class="d" data-i18n="mock.tue">M</span><span class="d" data-i18n="mock.wed">X</span><span class="d" data-i18n="mock.thu">J</span><span class="d" data-i18n="mock.fri">V</span>
-                    <span class="slot s1"></span><span class="slot"></span><span class="slot s2"></span><span class="slot"></span><span class="slot s3"></span>
-                    <span class="slot"></span><span class="slot s2"></span><span class="slot"></span><span class="slot s1"></span><span class="slot"></span>
-                    <span class="slot s3"></span><span class="slot"></span><span class="slot s1"></span><span class="slot s2"></span><span class="slot"></span>
-                    <span class="slot"></span><span class="slot s1"></span><span class="slot"></span><span class="slot"></span><span class="slot s2"></span>
-                  </div>
-                </div>
-              </div>
+              <picture class="mock-shot">
+                <source type="image/webp" srcset="assets/img/appointar-800.webp 800w, assets/img/appointar.webp 1400w" sizes="(max-width: 900px) 92vw, 640px">
+                <img src="assets/img/appointar.jpg" srcset="assets/img/appointar-800.jpg 800w, assets/img/appointar.jpg 1400w" sizes="(max-width: 900px) 92vw, 640px"
+                     width="1400" height="587" loading="lazy" decoding="async"
+                     alt="Página de inicio de Appointar: reservas de turnos online para negocios" data-i18n-attr="alt:projects.shotAlt">
+              </picture>
             </div>
-            <div class="float-card fc-pay">
+            <div class="float-card fc-pay" aria-hidden="true">
               <span class="fc-ico"><svg class="icon"><use href="#i-card"/></svg></span>
               <span><b data-i18n="mock.payT">Seña recibida</b><small>Mercado Pago</small></span>
             </div>
-            <div class="float-card fc-points">
+            <div class="float-card fc-points" aria-hidden="true">
               <span class="fc-ico fc-ico--accent"><svg class="icon"><use href="#i-star"/></svg></span>
               <span><b>+120 pts</b><small data-i18n="mock.pointsS">Cliente frecuente</small></span>
             </div>

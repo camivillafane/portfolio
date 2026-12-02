@@ -107,6 +107,10 @@ El idioma se elige así: primero el parámetro `?lang=en` de la URL, después lo
 
 En la sección de Appointar hay un bloque comentado (`STACK DE APPOINTAR`). Para mostrarlo, borrá `<!--` y `-->` alrededor de la lista y dejá solo las tecnologías que realmente usaste.
 
+### Cambiar la captura de Appointar
+
+La captura está en `assets/img/` en cuatro versiones: `appointar.webp` y `appointar.jpg` (1400 px de ancho) y `appointar-800.webp` y `appointar-800.jpg` (800 px, para celulares). Para cambiarla, reemplazá esos archivos con el mismo nombre. Podés generar los `.webp` en https://squoosh.app. Si la nueva captura tiene otra proporción, actualizá `width` y `height` del `<img>` dentro de `mock-shot` en `index.html`.
+
 ### Agregar otro proyecto
 
 Debajo del bloque de Appointar está la caja "Más proyectos y código en mi GitHub" (`more-projects`). Podés reemplazarla por tarjetas de proyectos nuevos o agregarlas antes de ella.
