@@ -31,7 +31,7 @@ window.I18N_EN = {
   /* Hero */
   "hero.eyebrow": "Open to full-time roles · Concordia, Argentina",
   "hero.role": "Web Developer",
-  "hero.lead": "I build web applications end to end with <strong>TypeScript, Angular and NestJS</strong>. I'm creative, self-taught and I like seeing ideas all the way through — that's how <a href=\"#proyectos\" class=\"inline-link\">Appointar</a> came to be, an appointment management platform I designed and built.",
+  "hero.lead": "I build web applications end to end: interfaces with <strong>Angular and TypeScript</strong>, APIs with <strong>NestJS</strong> and <strong>PostgreSQL</strong> databases. I'm creative, self-taught and I like seeing ideas all the way through — that's how <a href=\"#proyectos\" class=\"inline-link\">Appointar</a> came to be: an appointment management platform I designed, built and launched.",
   "hero.ctaProjects": "See my work",
   "hero.ctaContact": "Get in touch",
   "hero.photoAlt": "Portrait of Camila Villafañe",
