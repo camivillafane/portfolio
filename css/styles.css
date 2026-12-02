@@ -231,7 +231,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
 
 /* Retrato */
 .hero-visual { display: flex; justify-content: center; }
-.portrait { position: relative; margin: 0; width: min(100%, 480px); }
+.portrait { position: relative; margin: 0; width: min(100%, 340px); }
 .portrait-frame {
   position: relative; aspect-ratio: 4 / 5; border-radius: 220px 220px var(--radius-lg) var(--radius-lg);
   overflow: hidden; background: var(--paper-2);
@@ -599,12 +599,12 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
 
   .hero-inner { grid-template-columns: 1fr; }
   .hero-visual { order: -1; justify-content: flex-start; }
-  .portrait { width: min(48%, 260px); margin-left: 6px; }
+  .portrait { width: min(40%, 210px); margin-left: 6px; }
   .chip-a { left: auto; right: -30%; top: 10%; }
   .chip-b { right: -36%; top: 42%; }
   .chip-c { left: auto; right: -26%; bottom: 22%; }
   .portrait-tag { right: auto; left: 18%; }
-  .hero-visual { margin-bottom: 44px; }
+  .hero-visual { margin-bottom: 32px; }
   .hero { padding-top: calc(var(--header-h) + 28px); }
   .hero-title { margin-top: 28px; }
 
@@ -627,7 +627,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
   .ptab-count { display: none; }
   .skill { font-size: .92rem; padding: 8px 13px; }
   .filter { padding: 6px 11px; font-size: .82rem; }
-  .portrait { width: min(52%, 200px); }
+  .portrait { width: min(44%, 160px); }
   .portrait-frame { box-shadow: 10px 10px 0 0 var(--accent); }
   .eyebrow { font-size: .8rem; }
   .hero-title { margin-top: 20px; }
