@@ -196,7 +196,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
 
 .hero-title {
   margin: 0; flex: none;
-  font-size: clamp(3.4rem, 13vw, 14rem);
+  font-size: clamp(3.4rem, 11.4vw, 12rem);
   font-weight: 700; letter-spacing: -.045em; line-height: .92;
 }
 .hero-title .line { display: block; }
@@ -230,7 +230,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
 .social-link:hover span { background-size: 100% 1px; }
 
 /* Retrato */
-.portrait { position: relative; margin: 0 0 .1em; flex: none; width: clamp(84px, 25vw, 400px); }
+.portrait { position: relative; margin: 0 0 .1em; flex: none; width: clamp(84px, 22vw, 340px); }
 .portrait-frame {
   position: relative; aspect-ratio: 4 / 5; border-radius: 220px 220px var(--radius-lg) var(--radius-lg);
   overflow: hidden; background: var(--paper-2);
