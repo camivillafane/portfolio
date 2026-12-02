@@ -66,6 +66,7 @@
 
     updateMenuLabel();
     root.classList.remove('lang-pending');
+    document.dispatchEvent(new CustomEvent('langchange', { detail: currentLang }));
   }
 
   function setLang(lang, animate) {
@@ -236,11 +237,139 @@
     });
   });
 
+  /* ---------- Filtro de tecnologías ---------- */
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var skills = Array.prototype.slice.call(document.querySelectorAll('.skill'));
+  var skillsCount = document.querySelector('.skills-count');
+  var currentFilter = 'all';
+
+  function renderCount() {
+    if (!skillsCount) return;
+    var n = skills.filter(function (s) { return !s.classList.contains('is-dim'); }).length;
+    skillsCount.textContent = currentFilter === 'all' ? String(skills.length) : n + ' ' + (t('skills.countOf') || 'de') + ' ' + skills.length;
+  }
+
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      currentFilter = btn.getAttribute('data-filter');
+      filters.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      skills.forEach(function (s, i) {
+        var match = currentFilter === 'all' || s.getAttribute('data-cat') === currentFilter;
+        s.classList.toggle('is-dim', !match);
+        s.classList.remove('is-hit');
+        if (match && currentFilter !== 'all' && !reduceMotion()) {
+          void s.offsetWidth;
+          s.style.animationDelay = (i % 6) * 0.04 + 's';
+          s.classList.add('is-hit');
+        }
+      });
+      renderCount();
+    });
+  });
+
+  /* ---------- Funcionalidades de Appointar (avanza sola) ---------- */
+  var featSwitch = document.querySelector('.feat-switch');
+  var featTabs = Array.prototype.slice.call(document.querySelectorAll('.feat-tab'));
+  var featPanel = document.getElementById('feat-panel');
+  var featText = featPanel && featPanel.querySelector('.feat-panel-text');
+  var featNum = featPanel && featPanel.querySelector('.feat-num');
+  var featIndex = 0;
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  function showFeat(i, focus) {
+    featIndex = (i + featTabs.length) % featTabs.length;
+    featTabs.forEach(function (tab, k) {
+      var on = k === featIndex;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', String(on));
+      tab.setAttribute('tabindex', on ? '0' : '-1');
+    });
+    var active = featTabs[featIndex];
+    featPanel.setAttribute('aria-labelledby', active.id);
+    featNum.textContent = pad(featIndex + 1) + ' / ' + pad(featTabs.length);
+    featText.innerHTML = active.querySelector('.feat-tab-desc').innerHTML;
+    featText.classList.remove('is-in'); void featText.offsetWidth; featText.classList.add('is-in');
+    if (focus) active.focus();
+  }
+
+  if (featSwitch && featTabs.length) {
+    featTabs.forEach(function (tab, k) {
+      tab.addEventListener('click', function () { showFeat(k); });
+      tab.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); showFeat(featIndex + 1, true); }
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); showFeat(featIndex - 1, true); }
+        if (e.key === 'Home') { e.preventDefault(); showFeat(0, true); }
+        if (e.key === 'End') { e.preventDefault(); showFeat(featTabs.length - 1, true); }
+      });
+      // Cuando termina la barra de progreso, pasa a la siguiente
+      tab.querySelector('.feat-progress').addEventListener('animationend', function () {
+        if (tab.classList.contains('is-active') && featSwitch.classList.contains('is-auto')) showFeat(featIndex + 1);
+      });
+    });
+
+    if (!reduceMotion()) {
+      featSwitch.classList.add('is-auto', 'is-paused');
+      var hovering = false, inView = false;
+      var syncPause = function () { featSwitch.classList.toggle('is-paused', hovering || !inView); };
+      featSwitch.addEventListener('mouseenter', function () { hovering = true; syncPause(); });
+      featSwitch.addEventListener('mouseleave', function () { hovering = false; syncPause(); });
+      featSwitch.addEventListener('focusin', function () { hovering = true; syncPause(); });
+      featSwitch.addEventListener('focusout', function () { hovering = false; syncPause(); });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) { inView = entries[0].isIntersecting; syncPause(); }, { threshold: 0.4 }).observe(featSwitch);
+      }
+    }
+  }
+
+  /* ---------- Pestañas de trayectoria ---------- */
+  var ptabs = Array.prototype.slice.call(document.querySelectorAll('.ptab'));
+  var ink = document.querySelector('.ptab-ink');
+
+  function moveInk() {
+    var active = ptabs.filter(function (b) { return b.getAttribute('aria-selected') === 'true'; })[0];
+    if (!ink || !active) return;
+    ink.style.width = active.offsetWidth + 'px';
+    ink.style.transform = 'translateX(' + active.offsetLeft + 'px)';
+  }
+
+  function selectPtab(i, focus) {
+    ptabs.forEach(function (b, k) {
+      var on = k === i;
+      b.setAttribute('aria-selected', String(on));
+      b.setAttribute('tabindex', on ? '0' : '-1');
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) ptabs[i].focus();
+    moveInk();
+  }
+
+  ptabs.forEach(function (b, k) {
+    b.addEventListener('click', function () { selectPtab(k); });
+    b.addEventListener('keydown', function (e) {
+      var n = ptabs.length;
+      if (e.key === 'ArrowRight') { e.preventDefault(); selectPtab((k + 1) % n, true); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); selectPtab((k - 1 + n) % n, true); }
+      if (e.key === 'Home') { e.preventDefault(); selectPtab(0, true); }
+      if (e.key === 'End') { e.preventDefault(); selectPtab(n - 1, true); }
+    });
+  });
+  window.addEventListener('resize', moveInk);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(moveInk);
+
+  /* Al cambiar de idioma, refrescamos los textos generados por JS */
+  document.addEventListener('langchange', function () {
+    if (featTabs.length) featText.innerHTML = featTabs[featIndex].querySelector('.feat-tab-desc').innerHTML;
+    renderCount();
+    moveInk();
+  });
+
   /* ---------- Año del footer ---------- */
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 
   /* ---------- Inicio ---------- */
+  moveInk();
   var lang = initialLang();
   if (lang === 'en') applyLang('en'); else { currentLang = 'es'; root.classList.remove('lang-pending'); var sw = document.querySelector('.lang-switch'); if (sw) sw.setAttribute('data-active', 'es'); }
 })();

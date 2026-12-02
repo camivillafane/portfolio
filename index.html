@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Camila Villafañe — Técnica en Desarrollo Web</title>
-  <meta name="description" content="Portfolio de Camila Villafañe, Técnica en Desarrollo Web (UNER). TypeScript, Angular, NestJS y PostgreSQL. Creadora de Appointar, plataforma de gestión de turnos y reservas.">
+  <meta name="description" content="Portfolio de Camila Villafañe, Técnica en Desarrollo Web (UNER). HTML, CSS, JavaScript, TypeScript, Angular, NestJS y PostgreSQL. Creadora de Appointar, plataforma de gestión de turnos y reservas.">
   <meta name="author" content="Camila Villafañe">
   <meta name="theme-color" content="#F5F2EC">
   <link rel="canonical" href="https://camilavillafane.github.io/cv/">
@@ -48,7 +48,7 @@
     "email": "mailto:camivillaf07@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Concordia", "addressRegion": "Entre Ríos", "addressCountry": "AR" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Nacional de Entre Ríos" },
-    "knowsAbout": ["TypeScript", "Angular", "NestJS", "Java", "Python", "PostgreSQL", "TypeORM", "SQL", "Git"],
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "TypeScript", "Angular", "NestJS", "Java", "Python", "PostgreSQL", "TypeORM", "SQL", "Git"],
     "knowsLanguage": ["es", "en", "it"],
     "sameAs": ["https://www.linkedin.com/in/camivillaf", "https://github.com/camilavillafane"]
   }
@@ -176,8 +176,8 @@
 
       <div class="marquee" aria-hidden="true">
         <div class="marquee-track">
-          <span>TypeScript</span><b>✦</b><span>Angular</span><b>✦</b><span>NestJS</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>TypeORM</span><b>✦</b><span>Java</span><b>✦</b><span>Python</span><b>✦</b><span>SQL</span><b>✦</b><span>Git</span><b>✦</b><span>Figma</span><b>✦</b>
-          <span>TypeScript</span><b>✦</b><span>Angular</span><b>✦</b><span>NestJS</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>TypeORM</span><b>✦</b><span>Java</span><b>✦</b><span>Python</span><b>✦</b><span>SQL</span><b>✦</b><span>Git</span><b>✦</b><span>Figma</span><b>✦</b>
+          <span>JavaScript</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Angular</span><b>✦</b><span>NestJS</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>TypeORM</span><b>✦</b><span>Java</span><b>✦</b><span>Python</span><b>✦</b><span>SQL</span><b>✦</b><span>Git</span><b>✦</b><span>Figma</span><b>✦</b>
+          <span>JavaScript</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Angular</span><b>✦</b><span>NestJS</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>TypeORM</span><b>✦</b><span>Java</span><b>✦</b><span>Python</span><b>✦</b><span>SQL</span><b>✦</b><span>Git</span><b>✦</b><span>Figma</span><b>✦</b>
         </div>
       </div>
     </section>
@@ -198,18 +198,12 @@
             </p>
             <p class="reveal" data-i18n="about.p1">
               Me recibí de <strong>Técnica en Desarrollo Web</strong> en la Universidad Nacional de Entre Ríos,
-              una carrera de 3000 horas que terminé con un promedio de 8.71. Antes cursé parte de la
-              Licenciatura en Sistemas, en la misma universidad, donde di mis primeros pasos en programación.
+              después de cursar parte de la Licenciatura en Sistemas. Mientras estudiaba trabajé en atención al público
+              y administré la tienda online y las redes de un comercio: ahí aprendí a pensar en lo que necesita quien usa un producto.
             </p>
             <p class="reveal" data-i18n="about.p2">
-              En paralelo a la carrera trabajé en atención al público en un comercio de diseño y moda,
-              donde además administré la tienda online en Tienda Nube y las redes sociales. Esa experiencia
-              me dio algo que hoy aplico al desarrollo: entender qué necesita realmente quien usa un producto.
-            </p>
-            <p class="reveal" data-i18n="about.p3">
-              Me interesa construir productos completos, del frontend a la base de datos, y cuidar tanto
-              el código como la experiencia. Busco sumarme a un equipo de desarrollo donde aportar,
-              seguir aprendiendo y crecer profesionalmente.
+              Me interesa construir productos completos, del frontend a la base de datos. Busco sumarme a un equipo
+              de desarrollo donde aportar y seguir creciendo.
             </p>
           </div>
 
@@ -243,123 +237,65 @@
           <h2 class="section-title" id="skills-title" data-i18n="skills.title">Tecnologías y <em>habilidades</em></h2>
         </header>
 
-        <div class="skills-grid">
-          <article class="skill-card skill-card--wide reveal">
-            <div class="skill-card-head">
-              <span class="skill-idx mono">/frontend</span>
-              <h3 data-i18n="skills.front">Frontend</h3>
+        <div class="skills-layout">
+          <div class="skills-main reveal">
+            <div class="filters" role="group" aria-label="Filtrar tecnologías" data-i18n-attr="aria-label:skills.filter">
+              <button type="button" class="filter" data-filter="all" aria-pressed="true" data-i18n="skills.all">Todas</button>
+              <button type="button" class="filter" data-filter="front" aria-pressed="false"><i class="dot dot-front"></i><span data-i18n="skills.front">Frontend</span></button>
+              <button type="button" class="filter" data-filter="back" aria-pressed="false"><i class="dot dot-back"></i><span data-i18n="skills.back">Backend</span></button>
+              <button type="button" class="filter" data-filter="data" aria-pressed="false"><i class="dot dot-data"></i><span data-i18n="skills.db">Datos</span></button>
+              <button type="button" class="filter" data-filter="tools" aria-pressed="false"><i class="dot dot-tools"></i><span data-i18n="skills.tools">Herramientas</span></button>
+              <button type="button" class="filter" data-filter="design" aria-pressed="false"><i class="dot dot-design"></i><span data-i18n="skills.design">Diseño</span></button>
             </div>
-            <ul class="tags">
-              <li class="tag tag-strong">TypeScript</li>
-              <li class="tag tag-strong">Angular</li>
+            <ul class="skill-cloud">
+              <li class="skill" data-cat="front">HTML</li>
+              <li class="skill" data-cat="front">CSS</li>
+              <li class="skill" data-cat="front">JavaScript</li>
+              <li class="skill is-core" data-cat="front">TypeScript</li>
+              <li class="skill is-core" data-cat="front">Angular</li>
+              <li class="skill is-core" data-cat="back">NestJS</li>
+              <li class="skill" data-cat="back">Java</li>
+              <li class="skill" data-cat="back">Python</li>
+              <li class="skill is-core" data-cat="data">PostgreSQL</li>
+              <li class="skill" data-cat="data">TypeORM</li>
+              <li class="skill" data-cat="data">SQL</li>
+              <li class="skill" data-cat="data">MySQL</li>
+              <li class="skill" data-cat="tools">Git</li>
+              <li class="skill" data-cat="tools">Swagger</li>
+              <li class="skill" data-cat="tools">Postman</li>
+              <li class="skill" data-cat="tools">Google Docs / Sheets / Forms</li>
+              <li class="skill" data-cat="tools">Word / Excel</li>
+              <li class="skill" data-cat="design">Figma</li>
+              <li class="skill" data-cat="design">Canva</li>
+              <li class="skill" data-cat="design">Photoshop</li>
+              <li class="skill" data-cat="design">CapCut</li>
             </ul>
-          </article>
+            <p class="skills-note mono" aria-live="polite"><span class="skills-count">21</span> <span data-i18n="skills.count">tecnologías y herramientas</span></p>
+          </div>
 
-          <article class="skill-card skill-card--wide reveal">
-            <div class="skill-card-head">
-              <span class="skill-idx mono">/backend</span>
-              <h3 data-i18n="skills.back">Backend</h3>
+          <aside class="skills-side reveal">
+            <div class="side-block">
+              <h3 class="side-title mono" data-i18n="skills.langs">Idiomas</h3>
+              <ul class="lang-list">
+                <li><span data-i18n="skills.l1">Español</span><span class="mono" data-i18n="skills.l1v">Nativo</span><span class="meter" style="--v:1"></span></li>
+                <li><span data-i18n="skills.l2">Inglés</span><span class="mono" data-i18n="skills.l2v">Avanzado · C1–C2</span><span class="meter" style="--v:.9"></span></li>
+                <li><span data-i18n="skills.l3">Italiano</span><span class="mono" data-i18n="skills.l3v">Básico</span><span class="meter" style="--v:.3"></span></li>
+              </ul>
             </div>
-            <ul class="tags">
-              <li class="tag tag-strong">NestJS</li>
-              <li class="tag">Java</li>
-              <li class="tag">Python</li>
-            </ul>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <span class="skill-idx mono">/data</span>
-              <h3 data-i18n="skills.db">Bases de datos</h3>
+            <div class="side-block">
+              <h3 class="side-title mono" data-i18n="skills.soft">Habilidades</h3>
+              <ul class="soft-list">
+                <li data-i18n="skills.s1">Creatividad</li>
+                <li data-i18n="skills.s2">Rápido aprendizaje</li>
+                <li data-i18n="skills.s3">Resolución de problemas</li>
+                <li data-i18n="skills.s4">Comunicación escrita y oral</li>
+                <li data-i18n="skills.s5">Gestión del tiempo</li>
+                <li data-i18n="skills.s6">Adaptabilidad</li>
+                <li data-i18n="skills.s7">Responsabilidad</li>
+                <li data-i18n="skills.s8">Manejo de redes</li>
+              </ul>
             </div>
-            <ul class="tags">
-              <li class="tag tag-strong">PostgreSQL</li>
-              <li class="tag">TypeORM</li>
-              <li class="tag">SQL</li>
-              <li class="tag">MySQL</li>
-            </ul>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <span class="skill-idx mono">/tools</span>
-              <h3 data-i18n="skills.tools">Herramientas</h3>
-            </div>
-            <ul class="tags">
-              <li class="tag">Git</li>
-              <li class="tag">Swagger</li>
-              <li class="tag">Postman</li>
-            </ul>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <span class="skill-idx mono">/design</span>
-              <h3 data-i18n="skills.design">Diseño y edición</h3>
-            </div>
-            <ul class="tags">
-              <li class="tag">Figma</li>
-              <li class="tag">Canva</li>
-              <li class="tag">Photoshop</li>
-              <li class="tag">CapCut</li>
-            </ul>
-          </article>
-
-          <article class="skill-card skill-card--half reveal">
-            <div class="skill-card-head">
-              <span class="skill-idx mono">/office</span>
-              <h3 data-i18n="skills.office">Productividad</h3>
-            </div>
-            <ul class="tags">
-              <li class="tag">Google Docs</li>
-              <li class="tag">Google Sheets</li>
-              <li class="tag">Google Forms</li>
-              <li class="tag">Word</li>
-              <li class="tag">Excel</li>
-            </ul>
-          </article>
-
-          <article class="skill-card skill-card--lang reveal">
-            <div class="skill-card-head">
-              <span class="skill-idx mono">/i18n</span>
-              <h3 data-i18n="skills.langs">Idiomas</h3>
-            </div>
-            <ul class="lang-list">
-              <li>
-                <span data-i18n="skills.l1">Español</span>
-                <span class="mono" data-i18n="skills.l1v">Nativo</span>
-                <span class="meter" style="--v:1"></span>
-              </li>
-              <li>
-                <span data-i18n="skills.l2">Inglés</span>
-                <span class="mono" data-i18n="skills.l2v">Avanzado · C1–C2</span>
-                <span class="meter" style="--v:.9"></span>
-              </li>
-              <li>
-                <span data-i18n="skills.l3">Italiano</span>
-                <span class="mono" data-i18n="skills.l3v">Básico</span>
-                <span class="meter" style="--v:.3"></span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="skill-card skill-card--soft reveal">
-            <div class="skill-card-head">
-              <span class="skill-idx mono">/soft-skills</span>
-              <h3 data-i18n="skills.soft">Habilidades</h3>
-            </div>
-            <ul class="tags tags-soft">
-              <li class="tag" data-i18n="skills.s1">Creatividad</li>
-              <li class="tag" data-i18n="skills.s2">Rápido aprendizaje</li>
-              <li class="tag" data-i18n="skills.s3">Resolución de problemas</li>
-              <li class="tag" data-i18n="skills.s4">Comunicación escrita y oral</li>
-              <li class="tag" data-i18n="skills.s5">Gestión del tiempo</li>
-              <li class="tag" data-i18n="skills.s6">Adaptabilidad</li>
-              <li class="tag" data-i18n="skills.s7">Responsabilidad</li>
-              <li class="tag" data-i18n="skills.s8">Manejo de redes</li>
-            </ul>
-          </article>
-
+          </aside>
         </div>
       </div>
     </section>
@@ -448,38 +384,50 @@
         </div>
 
         <div class="container">
-          <ul class="features-list">
-            <li class="feat reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
-              <h4 data-i18n="f.1t">Reservas 24/7</h4>
-              <p data-i18n="f.1d">Los clientes reservan online a cualquier hora, sin llamadas ni mensajes.</p>
-            </li>
-            <li class="feat reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
-              <h4 data-i18n="f.2t">Turnos, servicios y profesionales</h4>
-              <p data-i18n="f.2d">Agenda organizada por servicio y por profesional, con disponibilidad en tiempo real.</p>
-            </li>
-            <li class="feat reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>
-              <h4 data-i18n="f.3t">Señas con Mercado Pago</h4>
-              <p data-i18n="f.3d">Integración para cobrar señas al reservar y reducir las ausencias.</p>
-            </li>
-            <li class="feat reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
-              <h4 data-i18n="f.4t">Gestión de clientes</h4>
-              <p data-i18n="f.4d">Toda la información de cada cliente y su historial de turnos en un mismo lugar.</p>
-            </li>
-            <li class="feat reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
-              <h4 data-i18n="f.5t">Puntos de fidelización</h4>
-              <p data-i18n="f.5d">Un sistema de puntos que premia a los clientes que vuelven.</p>
-            </li>
-            <li class="feat reveal">
-              <svg class="icon" aria-hidden="true"><use href="#i-layout"/></svg>
-              <h4 data-i18n="f.6t">Panel de administración</h4>
-              <p data-i18n="f.6d">Un panel para que el negocio controle su operación diaria de un vistazo.</p>
-            </li>
-          </ul>
+          <div class="feat-switch reveal">
+            <div class="feat-tabs" role="tablist" aria-label="Funcionalidades de Appointar" data-i18n-attr="aria-label:f.label">
+              <button type="button" class="feat-tab is-active" role="tab" id="ft-1" aria-selected="true" aria-controls="feat-panel" tabindex="0">
+                <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+                <span class="feat-tab-title" data-i18n="f.1t">Reservas 24/7</span>
+                <span class="feat-tab-desc" data-i18n="f.1d" hidden>Los clientes reservan online a cualquier hora, sin llamadas ni mensajes.</span>
+                <span class="feat-progress" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="feat-tab" role="tab" id="ft-2" aria-selected="false" aria-controls="feat-panel" tabindex="-1">
+                <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+                <span class="feat-tab-title" data-i18n="f.2t">Turnos, servicios y profesionales</span>
+                <span class="feat-tab-desc" data-i18n="f.2d" hidden>Agenda organizada por servicio y por profesional, con disponibilidad en tiempo real.</span>
+                <span class="feat-progress" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="feat-tab" role="tab" id="ft-3" aria-selected="false" aria-controls="feat-panel" tabindex="-1">
+                <svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>
+                <span class="feat-tab-title" data-i18n="f.3t">Señas con Mercado Pago</span>
+                <span class="feat-tab-desc" data-i18n="f.3d" hidden>Integración para cobrar señas al reservar y reducir las ausencias.</span>
+                <span class="feat-progress" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="feat-tab" role="tab" id="ft-4" aria-selected="false" aria-controls="feat-panel" tabindex="-1">
+                <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+                <span class="feat-tab-title" data-i18n="f.4t">Gestión de clientes</span>
+                <span class="feat-tab-desc" data-i18n="f.4d" hidden>Toda la información de cada cliente y su historial de turnos en un mismo lugar.</span>
+                <span class="feat-progress" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="feat-tab" role="tab" id="ft-5" aria-selected="false" aria-controls="feat-panel" tabindex="-1">
+                <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                <span class="feat-tab-title" data-i18n="f.5t">Puntos de fidelización</span>
+                <span class="feat-tab-desc" data-i18n="f.5d" hidden>Un sistema de puntos que premia a los clientes que vuelven.</span>
+                <span class="feat-progress" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="feat-tab" role="tab" id="ft-6" aria-selected="false" aria-controls="feat-panel" tabindex="-1">
+                <svg class="icon" aria-hidden="true"><use href="#i-layout"/></svg>
+                <span class="feat-tab-title" data-i18n="f.6t">Panel de administración</span>
+                <span class="feat-tab-desc" data-i18n="f.6d" hidden>Un panel para que el negocio controle su operación diaria de un vistazo.</span>
+                <span class="feat-progress" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="feat-panel" id="feat-panel" role="tabpanel" aria-labelledby="ft-1" aria-live="polite">
+              <span class="feat-num mono">01 / 06</span>
+              <p class="feat-panel-text">Los clientes reservan online a cualquier hora, sin llamadas ni mensajes.</p>
+            </div>
+          </div>
         </div>
       </article>
 
@@ -502,13 +450,35 @@
           <h2 class="section-title" id="path-title" data-i18n="path.title">Experiencia y <em>formación</em></h2>
         </header>
 
-        <div class="path-grid">
-          <div class="path-col">
-            <h3 class="path-col-title mono" data-i18n="path.edu">Formación</h3>
-            <ol class="timeline">
-              <li class="tl-item reveal">
+        <div class="ptabs reveal" role="tablist" aria-label="Trayectoria" data-i18n-attr="aria-label:path.tabs">
+          <button type="button" class="ptab" role="tab" id="pt-exp" aria-controls="pp-exp" aria-selected="true" tabindex="0"><span data-i18n="path.exp">Experiencia</span><span class="ptab-count mono">01</span></button>
+          <button type="button" class="ptab" role="tab" id="pt-edu" aria-controls="pp-edu" aria-selected="false" tabindex="-1"><span data-i18n="path.edu">Formación</span><span class="ptab-count mono">03</span></button>
+          <button type="button" class="ptab" role="tab" id="pt-courses" aria-controls="pp-courses" aria-selected="false" tabindex="-1"><span data-i18n="path.courses">Cursos</span><span class="ptab-count mono">04</span></button>
+          <span class="ptab-ink" aria-hidden="true"></span>
+        </div>
+
+        <div class="ppanels reveal">
+          <div class="ppanel" id="pp-exp" role="tabpanel" aria-labelledby="pt-exp" tabindex="0">
+            <article class="xp">
+              <div class="xp-head">
+                <span class="tl-date mono" data-i18n="path.x1d">Ago 2024 – Ago 2026</span>
+                <h3 data-i18n="path.x1t">Atención al público</h3>
+                <p class="tl-org" data-i18n="path.x1o">Comercio de diseño y moda · Concordia, E. R. · Media jornada</p>
+              </div>
+              <ul class="tl-list">
+                <li data-i18n="path.x1a">Venta y atención personalizada de accesorios de diseño, indumentaria y moda.</li>
+                <li data-i18n="path.x1b">Administración de la tienda online en Tienda Nube y de las redes sociales.</li>
+                <li data-i18n="path.x1c">Control de stock, gestión de inventario, reposición y facturación en ARCA.</li>
+                <li data-i18n="path.x1e">Mantenimiento del local.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="ppanel" id="pp-edu" role="tabpanel" aria-labelledby="pt-edu" tabindex="0" hidden>
+            <ol class="htimeline">
+              <li class="ht-item">
                 <span class="tl-date mono" data-i18n="path.e1d">Mar 2024 – 2026</span>
-                <h4 data-i18n="path.e1t">Tecnicatura en Desarrollo Web</h4>
+                <h3 data-i18n="path.e1t">Tecnicatura en Desarrollo Web</h3>
                 <p class="tl-org">Universidad Nacional de Entre Ríos</p>
                 <ul class="tl-meta">
                   <li class="badge badge-accent" data-i18n="path.e1b1">Graduada</li>
@@ -516,55 +486,27 @@
                   <li class="badge" data-i18n="path.e1b3">3000 horas</li>
                 </ul>
               </li>
-              <li class="tl-item reveal">
+              <li class="ht-item">
                 <span class="tl-date mono">2020 – 2023</span>
-                <h4 data-i18n="path.e2t">Licenciatura en Sistemas</h4>
+                <h3 data-i18n="path.e2t">Licenciatura en Sistemas</h3>
                 <p class="tl-org">Universidad Nacional de Entre Ríos</p>
                 <ul class="tl-meta"><li class="badge" data-i18n="path.e2b">Formación incompleta</li></ul>
               </li>
-              <li class="tl-item reveal">
+              <li class="ht-item">
                 <span class="tl-date mono">2010 – 2016</span>
-                <h4 data-i18n="path.e3t">Educación Secundaria</h4>
+                <h3 data-i18n="path.e3t">Educación Secundaria</h3>
                 <p class="tl-org">Escuela Normal D. F. Sarmiento · Concordia, E. R.</p>
                 <ul class="tl-meta"><li class="badge" data-i18n="path.e3b">Orientación en Humanidades</li></ul>
               </li>
             </ol>
           </div>
 
-          <div class="path-col">
-            <h3 class="path-col-title mono" data-i18n="path.exp">Experiencia</h3>
-            <ol class="timeline">
-              <li class="tl-item reveal">
-                <span class="tl-date mono" data-i18n="path.x1d">Ago 2024 – Ago 2026</span>
-                <h4 data-i18n="path.x1t">Atención al público</h4>
-                <p class="tl-org" data-i18n="path.x1o">Comercio de diseño y moda · Concordia, E. R. · Media jornada</p>
-                <ul class="tl-list">
-                  <li data-i18n="path.x1a">Venta y atención personalizada de accesorios de diseño, indumentaria y moda.</li>
-                  <li data-i18n="path.x1b">Administración de la tienda online en Tienda Nube y de las redes sociales.</li>
-                  <li data-i18n="path.x1c">Control de stock, gestión de inventario, reposición y facturación en ARCA.</li>
-                  <li data-i18n="path.x1e">Mantenimiento del local.</li>
-                </ul>
-              </li>
-            </ol>
-
-            <h3 class="path-col-title mono path-col-title--spaced" data-i18n="path.courses">Cursos</h3>
+          <div class="ppanel" id="pp-courses" role="tabpanel" aria-labelledby="pt-courses" tabindex="0" hidden>
             <ul class="courses">
-              <li class="course reveal">
-                <span class="mono">2024</span>
-                <div><h4>English for Coders</h4><p data-i18n="path.c1">DIEC Concordia · Inglés conversacional y técnico para programadores</p></div>
-              </li>
-              <li class="course reveal">
-                <span class="mono">2024</span>
-                <div><h4>Community Manager</h4><p data-i18n="path.c2">DIEC Concordia · Gestión de redes sociales</p></div>
-              </li>
-              <li class="course reveal">
-                <span class="mono">2023</span>
-                <div><h4 data-i18n="path.c3t">Introducción a las Bases de Datos Relacionales</h4><p>TodoCode · MySQL</p></div>
-              </li>
-              <li class="course reveal">
-                <span class="mono">2020</span>
-                <div><h4 data-i18n="path.c4t">Fundamentos de la Programación</h4><p>UTN FRBA e-learning</p></div>
-              </li>
+              <li class="course"><span class="mono">2024</span><div><h3>English for Coders</h3><p data-i18n="path.c1">DIEC Concordia · Inglés conversacional y técnico para programadores</p></div></li>
+              <li class="course"><span class="mono">2024</span><div><h3>Community Manager</h3><p data-i18n="path.c2">DIEC Concordia · Gestión de redes sociales</p></div></li>
+              <li class="course"><span class="mono">2023</span><div><h3 data-i18n="path.c3t">Introducción a las Bases de Datos Relacionales</h3><p>TodoCode · MySQL</p></div></li>
+              <li class="course"><span class="mono">2020</span><div><h3 data-i18n="path.c4t">Fundamentos de la Programación</h3><p>UTN FRBA e-learning</p></div></li>
             </ul>
           </div>
         </div>

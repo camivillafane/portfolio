@@ -40,9 +40,8 @@ window.I18N_EN = {
   /* Sobre mí */
   "about.title": "About <em>me</em>",
   "about.lead": "I'm a highly creative, self-taught person. I enjoy working with people and I reach my goals in an organized, efficient way.",
-  "about.p1": "I hold a degree in <strong>Web Development</strong> (Técnica en Desarrollo Web) from Universidad Nacional de Entre Ríos — a 3,000-hour program I completed with an 8.71/10 average. Before that, I studied part of the Information Systems degree at the same university, where I took my first steps in programming.",
-  "about.p2": "While studying, I worked in customer service at a design and fashion store, where I also ran the online shop on Tienda Nube and the store's social media. That experience taught me something I now bring to development: understanding what the people using a product actually need.",
-  "about.p3": "I'm interested in building complete products, from the frontend to the database, caring as much about the code as about the experience. I'm looking to join a development team where I can contribute, keep learning and grow professionally.",
+  "about.p1": "I hold a degree in <strong>Web Development</strong> (Técnica en Desarrollo Web) from Universidad Nacional de Entre Ríos, after studying part of the Information Systems program there. While studying, I worked in customer service and ran a store's online shop and social media — which taught me to think about what the people using a product actually need.",
+  "about.p2": "I'm interested in building complete products, from the frontend to the database. I'm looking to join a development team where I can contribute and keep growing.",
   "about.stat1": "Academic average",
   "about.stat2": "Training hours",
   "about.stat3": "English",
@@ -53,9 +52,13 @@ window.I18N_EN = {
   "skills.title": "Tech & <em>skills</em>",
   "skills.front": "Frontend",
   "skills.back": "Backend",
-  "skills.db": "Databases",
+  "skills.db": "Data",
+  "skills.filter": "Filter technologies",
+  "skills.all": "All",
+  "skills.count": "technologies & tools",
+  "skills.countOf": "of",
   "skills.tools": "Tools",
-  "skills.design": "Design & editing",
+  "skills.design": "Design",
   "skills.office": "Productivity",
   "skills.soft": "Soft skills",
   "skills.s1": "Creativity",
@@ -89,6 +92,7 @@ window.I18N_EN = {
   "mock.payT": "Deposit received",
   "mock.pointsS": "Returning client",
 
+  "f.label": "Appointar features",
   "f.1t": "24/7 online booking",
   "f.1d": "Customers book online whenever they want — no calls or messages needed.",
   "f.2t": "Appointments, services & staff",
@@ -105,6 +109,7 @@ window.I18N_EN = {
   /* Trayectoria */
   "path.title": "Experience & <em>education</em>",
   "path.edu": "Education",
+  "path.tabs": "Background",
   "path.e1d": "Mar 2024 – 2026",
   "path.e1t": "Associate Degree in Web Development",
   "path.e1b1": "Graduated",
@@ -145,6 +150,7 @@ window.I18N_EN = {
 
 /* Textos en español que solo usa JavaScript (los del HTML se leen solos) */
 window.I18N_ES_EXTRA = {
+  "skills.countOf": "de",
   "nav.menuClose": "Cerrar menú",
   "contact.copied": "Email copiado al portapapeles",
   "contact.copyFail": "No se pudo copiar — el email es camivillaf07@gmail.com"
