@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://camilavillafane.github.io/cv/sitemap.xml
+Sitemap: https://camilavillafane.vercel.app/sitemap.xml

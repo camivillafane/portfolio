@@ -155,6 +155,9 @@
       var s = document.querySelector(a.getAttribute('href'));
       if (s) sectionObserver.observe(s);
     });
+    // El inicio no tiene link en el menú: al volver arriba se limpia la marca
+    var heroSection = document.getElementById('inicio');
+    if (heroSection) sectionObserver.observe(heroSection);
   }
 
   /* ---------- Animaciones de aparición ---------- */

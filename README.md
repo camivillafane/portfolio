@@ -2,10 +2,10 @@
 
 Portfolio personal bilingüe (español / inglés) de **Camila Villafañe**, Técnica en Desarrollo Web.
 
-🔗 **Sitio:** https://camilavillafane.github.io/cv/
-🔗 **Versión en inglés:** https://camilavillafane.github.io/cv/?lang=en
+🔗 **Sitio:** https://camilavillafane.vercel.app/
+🔗 **Versión en inglés:** https://camilavillafane.vercel.app/?lang=en
 
-Está hecho con HTML, CSS y JavaScript, sin frameworks, sin dependencias y sin paso de compilación. Por eso funciona directamente en GitHub Pages.
+Está hecho con HTML, CSS y JavaScript, sin frameworks, sin dependencias y sin paso de compilación. Por eso se publica tal cual en Vercel o GitHub Pages.
 
 ---
 
@@ -28,7 +28,7 @@ cv/
 │   └── apple-touch-icon.png
 ├── robots.txt
 ├── sitemap.xml
-└── .nojekyll           ← Le indica a GitHub Pages que sirva los archivos tal cual
+└── .nojekyll           ← Solo para GitHub Pages: sirve los archivos tal cual
 ```
 
 ---
@@ -129,29 +129,31 @@ Debajo del bloque de Appointar está la caja "Más proyectos y código en mi Git
 
 ---
 
-## Publicar con GitHub Pages
+## Publicar
 
-1. Subí los archivos a la rama `main` del repositorio `camilavillafane/cv`:
-   ```bash
-   git add .
-   git commit -m "Portfolio"
-   git push origin main
-   ```
-2. En GitHub, entrá al repositorio → **Settings** → **Pages**.
-3. En **Build and deployment** → **Source**, elegí **Deploy from a branch**.
-4. En **Branch**, elegí `main` y la carpeta `/ (root)`. Tocá **Save**.
-5. Esperá uno o dos minutos. El sitio queda en:
-   **https://camilavillafane.github.io/cv/**
+El sitio está publicado en **Vercel**, conectado al repositorio `camilavillafane/cv`:
+**https://camilavillafane.vercel.app/**
 
-Cada vez que hagas `git push` a `main`, el sitio se actualiza solo.
+Cada vez que hagas `git push` a `main`, Vercel vuelve a publicarlo solo en uno o dos minutos:
+
+```bash
+git add .
+git commit -m "Actualizo el portfolio"
+git push origin main
+```
+
+Configuración del proyecto en Vercel (por si hay que crearlo de nuevo): *Application Preset* **Other**, *Root Directory* `./`, y *Build*, *Output* e *Install Command* vacíos. No usa variables de entorno.
+
+### Alternativa: GitHub Pages
+
+También funciona en GitHub Pages sin cambios en el código: en el repo, **Settings → Pages → Deploy from a branch → `main` / `(root)`**. Queda en `https://camilavillafane.github.io/cv/`. En ese caso, actualizá las direcciones como se explica abajo, y en `404.html` agregá `/cv` al principio de los enlaces.
 
 ### Si cambia la dirección del sitio
 
-Las URLs absolutas (para Google y para la vista previa en redes) apuntan a `https://camilavillafane.github.io/cv/`. Si renombrás el repositorio o usás un dominio propio, reemplazá esa dirección en:
+Las direcciones completas (para Google y para la vista previa en redes) apuntan a `https://camilavillafane.vercel.app/`. Si usás un dominio propio, reemplazá esa dirección en:
 
 - `index.html` (canonical, `hreflang`, `og:url`, `og:image`, `twitter:image` y el bloque JSON-LD)
 - `sitemap.xml` y `robots.txt`
-- `404.html` (los enlaces que empiezan con `/cv/`)
 
 ### Verificar la vista previa en redes
 
