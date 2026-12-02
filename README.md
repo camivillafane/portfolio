@@ -90,14 +90,18 @@ El idioma se elige así: primero el parámetro `?lang=en` de la URL, después lo
 |-------------------------------------|--------------------------------------------------------------------------|
 | Presentación del inicio             | `index.html` → sección `id="inicio"`                                     |
 | Texto "Sobre mí" y números          | `index.html` → sección `id="sobre-mi"`                                   |
-| Tecnologías                         | `index.html` → sección `id="habilidades"` (cada `<li class="tag">`)      |
+| Tecnologías                         | `index.html` → sección `id="habilidades"` (cada `<li class="skill" data-cat="…">`) |
 | Appointar                           | `index.html` → sección `id="proyectos"`                                  |
 | Experiencia, formación y cursos     | `index.html` → sección `id="trayectoria"`                                |
 | Email y redes                       | Buscá `camivillaf07@gmail.com`, `linkedin.com/in/camivillaf` y `github.com/camilavillafane` y reemplazalos en todo el archivo |
 | Colores                             | `css/styles.css` → variables en `:root` (`--accent`, `--ink`, `--paper`) |
 | Título y descripción para Google    | `<title>` y `<meta name="description">` en `index.html` (y `meta.title` / `meta.description` en `i18n.js`) |
 
-> Las etiquetas `<li class="tag tag-strong">` se ven resaltadas (fondo oscuro). Usalas para tus tecnologías principales.
+> **Tecnologías:** cada una es un `<li class="skill" data-cat="front">`. El `data-cat` define en qué filtro aparece (`front`, `back`, `data`, `tools` o `design`). Agregá `is-core` (`class="skill is-core"`) para resaltarla con fondo oscuro. Si agregás o quitás tecnologías, el contador se actualiza solo; solo cambiá el número inicial en `<span class="skills-count">`.
+>
+> **Funcionalidades de Appointar:** cada pestaña (`<button class="feat-tab">`) tiene un título y una descripción oculta (`feat-tab-desc`). La descripción se muestra en el panel de abajo y las pestañas avanzan solas cada 5 segundos (se pausan si pasás el mouse). La primera descripción también está escrita dentro de `feat-panel-text`.
+>
+> **Experiencia / Formación / Cursos:** son pestañas. El contenido de cada una está en los bloques `id="pp-exp"`, `id="pp-edu"` e `id="pp-courses"`. El número junto a cada pestaña (`ptab-count`) es manual.
 
 ### Mostrar las tecnologías de Appointar
 
@@ -105,7 +109,7 @@ En la sección de Appointar hay un bloque comentado (`STACK DE APPOINTAR`). Para
 
 ### Agregar otro proyecto
 
-Debajo del bloque de Appointar está la caja "Más proyectos y código en mi GitHub". Podés reemplazarla o agregar tarjetas nuevas antes de ella. Para un diseño consistente, copiá el estilo de las tarjetas de habilidades (`skill-card`).
+Debajo del bloque de Appointar está la caja "Más proyectos y código en mi GitHub" (`more-projects`). Podés reemplazarla por tarjetas de proyectos nuevos o agregarlas antes de ella.
 
 ---
 
