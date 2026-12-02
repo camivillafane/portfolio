@@ -179,6 +179,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
   mask-image: radial-gradient(ellipse 70% 60% at 70% 35%, #000 20%, transparent 75%);
 }
 .hero-inner { position: relative; padding-bottom: clamp(56px, 9vh, 104px); }
+.hero-copy { width: fit-content; max-width: 100%; margin-inline: auto; }
 .hero-head { display: flex; align-items: flex-end; gap: clamp(18px, 3.2vw, 52px); margin-top: 28px; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 10px;
@@ -194,7 +195,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
 
 .hero-title {
   margin: 0; flex: none;
-  font-size: clamp(3.4rem, 8.6vw, 8.6rem);
+  font-size: clamp(3.4rem, 10.4vw, 10.5rem);
   font-weight: 700; letter-spacing: -.045em; line-height: .92;
 }
 .hero-title .line { display: block; }
@@ -228,7 +229,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
 .social-link:hover span { background-size: 100% 1px; }
 
 /* Retrato */
-.portrait { position: relative; margin: 0 0 .1em; flex: none; width: clamp(84px, 17.5vw, 238px); }
+.portrait { position: relative; margin: 0 0 .1em; flex: none; width: clamp(84px, 20vw, 290px); }
 .portrait-frame {
   position: relative; aspect-ratio: 4 / 5; border-radius: 220px 220px var(--radius-lg) var(--radius-lg);
   overflow: hidden; background: var(--paper-2);
