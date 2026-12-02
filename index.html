@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camila Villafañe — Técnica en Desarrollo Web</title>
+  <meta name="description" content="Portfolio de Camila Villafañe, Técnica en Desarrollo Web (UNER). TypeScript, Angular, NestJS y PostgreSQL. Creadora de Appointar, plataforma de gestión de turnos y reservas.">
+  <meta name="author" content="Camila Villafañe">
+  <meta name="theme-color" content="#F5F2EC">
+  <link rel="canonical" href="https://camilavillafane.github.io/cv/">
+  <link rel="alternate" hreflang="es" href="https://camilavillafane.github.io/cv/">
+  <link rel="alternate" hreflang="en" href="https://camilavillafane.github.io/cv/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://camilavillafane.github.io/cv/">
+
+  <!-- Open Graph / redes sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://camilavillafane.github.io/cv/">
+  <meta property="og:title" content="Camila Villafañe — Técnica en Desarrollo Web">
+  <meta property="og:description" content="TypeScript, Angular, NestJS y PostgreSQL. Creadora de Appointar, plataforma de gestión de turnos y reservas.">
+  <meta property="og:image" content="https://camilavillafane.github.io/cv/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Camila Villafañe, Técnica en Desarrollo Web">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Camila Villafañe — Técnica en Desarrollo Web">
+  <meta name="twitter:description" content="TypeScript, Angular, NestJS y PostgreSQL. Creadora de Appointar.">
+  <meta name="twitter:image" content="https://camilavillafane.github.io/cv/assets/img/og-image.jpg">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="preload" as="image" href="assets/img/camila.webp" type="image/webp">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Camila Villafañe",
+    "jobTitle": "Técnica en Desarrollo Web",
+    "url": "https://camilavillafane.github.io/cv/",
+    "image": "https://camilavillafane.github.io/cv/assets/img/camila.jpg",
+    "email": "mailto:camivillaf07@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Concordia", "addressRegion": "Entre Ríos", "addressCountry": "AR" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Nacional de Entre Ríos" },
+    "knowsAbout": ["TypeScript", "Angular", "NestJS", "Java", "Python", "PostgreSQL", "TypeORM", "SQL", "Git"],
+    "knowsLanguage": ["es", "en", "it"],
+    "sameAs": ["https://www.linkedin.com/in/camivillaf", "https://github.com/camilavillafane"]
+  }
+  </script>
+  <!-- Aplica el idioma guardado antes de pintar, para evitar un "salto" de texto -->
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var s = localStorage.getItem('lang');
+        var l = q || s || ((navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+        if (l === 'en') {
+          document.documentElement.classList.add('lang-pending');
+          // Red de seguridad: si el JS principal fallara, mostramos el contenido igual
+          setTimeout(function () { document.documentElement.classList.remove('lang-pending'); }, 1500);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Principal" data-i18n-attr="aria-label:nav.label">
+      <a href="#inicio" class="brand" aria-label="Camila Villafañe — inicio">
+        <span class="brand-mark" aria-hidden="true">cv<span class="brand-dot"></span></span>
+        <span class="brand-name">Camila Villafañe</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="#habilidades" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="#trayectoria" data-i18n="nav.path">Trayectoria</a></li>
+        <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true" lang="es" title="Español">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+          <span class="lang-thumb" aria-hidden="true"></span>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú" data-i18n-attr="aria-label:nav.menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Disponible full time · Concordia, Entre Ríos</span>
+          </p>
+
+          <h1 class="hero-title reveal" id="hero-title">
+            <span class="line">Camila</span>
+            <span class="line"><em>Villafañe</em></span>
+          </h1>
+
+          <p class="hero-role reveal" data-i18n="hero.role">Técnica en Desarrollo Web</p>
+
+          <p class="hero-lead reveal" data-i18n="hero.lead">
+            Construyo aplicaciones web de punta a punta con <strong>TypeScript, Angular y NestJS</strong>.
+            Soy creativa, autodidacta y me gusta llevar las ideas hasta el final: así nació
+            <a href="#proyectos" class="inline-link">Appointar</a>, una plataforma de gestión de turnos que diseñé y desarrollé.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#proyectos" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">Ver proyectos</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+            </a>
+            <a href="#contacto" class="btn btn-ghost">
+              <span data-i18n="hero.ctaContact">Contactarme</span>
+            </a>
+          </div>
+
+          <ul class="social reveal" aria-label="Redes" data-i18n-attr="aria-label:social.label">
+            <li>
+              <a href="https://www.linkedin.com/in/camivillaf" target="_blank" rel="noopener" class="social-link">
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/camilavillafane" target="_blank" rel="noopener" class="social-link">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:camivillaf07@gmail.com" class="social-link">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Email</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <figure class="portrait">
+            <div class="portrait-frame">
+              <picture>
+                <source srcset="assets/img/camila.webp" type="image/webp">
+                <img src="assets/img/camila.jpg" width="400" height="400" alt="Retrato de Camila Villafañe" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high">
+              </picture>
+            </div>
+            <span class="chip chip-a" aria-hidden="true"><i></i>TypeScript</span>
+            <span class="chip chip-b" aria-hidden="true"><i></i>Angular</span>
+            <span class="chip chip-c" aria-hidden="true"><i></i>NestJS</span>
+            <figcaption class="portrait-tag">
+              <span class="mono">UNER</span>
+              <span data-i18n="hero.tag">Graduada · Promedio 8.71</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>TypeScript</span><b>✦</b><span>Angular</span><b>✦</b><span>NestJS</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>TypeORM</span><b>✦</b><span>Java</span><b>✦</b><span>Python</span><b>✦</b><span>SQL</span><b>✦</b><span>Git</span><b>✦</b><span>Figma</span><b>✦</b>
+          <span>TypeScript</span><b>✦</b><span>Angular</span><b>✦</b><span>NestJS</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>TypeORM</span><b>✦</b><span>Java</span><b>✦</b><span>Python</span><b>✦</b><span>SQL</span><b>✦</b><span>Git</span><b>✦</b><span>Figma</span><b>✦</b>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section class="section about" id="sobre-mi" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num mono">01</span>
+          <h2 class="section-title" id="about-title" data-i18n="about.title">Sobre <em>mí</em></h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-lead reveal" data-i18n="about.lead">
+              Soy una persona muy creativa y autodidacta. Me gusta relacionarme con las personas
+              y cumplir mis objetivos de manera ordenada y eficaz.
+            </p>
+            <p class="reveal" data-i18n="about.p1">
+              Me recibí de <strong>Técnica en Desarrollo Web</strong> en la Universidad Nacional de Entre Ríos,
+              una carrera de 3000 horas que terminé con un promedio de 8.71. Antes cursé parte de la
+              Licenciatura en Sistemas, en la misma universidad, donde di mis primeros pasos en programación.
+            </p>
+            <p class="reveal" data-i18n="about.p2">
+              En paralelo a la carrera trabajé en atención al público en un comercio de diseño y moda,
+              donde además administré la tienda online en Tienda Nube y las redes sociales. Esa experiencia
+              me dio algo que hoy aplico al desarrollo: entender qué necesita realmente quien usa un producto.
+            </p>
+            <p class="reveal" data-i18n="about.p3">
+              Me interesa construir productos completos, del frontend a la base de datos, y cuidar tanto
+              el código como la experiencia. Busco sumarme a un equipo de desarrollo donde aportar,
+              seguir aprendiendo y crecer profesionalmente.
+            </p>
+          </div>
+
+          <dl class="stats">
+            <div class="stat reveal">
+              <dt data-i18n="about.stat1">Promedio académico</dt>
+              <dd><span class="count" data-count="8.71" data-decimals="2">8.71</span></dd>
+            </div>
+            <div class="stat reveal">
+              <dt data-i18n="about.stat2">Horas de formación</dt>
+              <dd><span class="count" data-count="3000">3000</span></dd>
+            </div>
+            <div class="stat reveal">
+              <dt data-i18n="about.stat3">Inglés</dt>
+              <dd>C1–C2</dd>
+            </div>
+            <div class="stat reveal">
+              <dt data-i18n="about.stat4">Disponibilidad</dt>
+              <dd data-i18n="about.stat4v">Full time</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HABILIDADES ============ -->
+    <section class="section skills" id="habilidades" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num mono">02</span>
+          <h2 class="section-title" id="skills-title" data-i18n="skills.title">Tecnologías y <em>habilidades</em></h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card skill-card--wide reveal">
+            <div class="skill-card-head">
+              <span class="skill-idx mono">/frontend</span>
+              <h3 data-i18n="skills.front">Frontend</h3>
+            </div>
+            <ul class="tags">
+              <li class="tag tag-strong">TypeScript</li>
+              <li class="tag tag-strong">Angular</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--wide reveal">
+            <div class="skill-card-head">
+              <span class="skill-idx mono">/backend</span>
+              <h3 data-i18n="skills.back">Backend</h3>
+            </div>
+            <ul class="tags">
+              <li class="tag tag-strong">NestJS</li>
+              <li class="tag">Java</li>
+              <li class="tag">Python</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-idx mono">/data</span>
+              <h3 data-i18n="skills.db">Bases de datos</h3>
+            </div>
+            <ul class="tags">
+              <li class="tag tag-strong">PostgreSQL</li>
+              <li class="tag">TypeORM</li>
+              <li class="tag">SQL</li>
+              <li class="tag">MySQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-idx mono">/tools</span>
+              <h3 data-i18n="skills.tools">Herramientas</h3>
+            </div>
+            <ul class="tags">
+              <li class="tag">Git</li>
+              <li class="tag">Swagger</li>
+              <li class="tag">Postman</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-idx mono">/design</span>
+              <h3 data-i18n="skills.design">Diseño y edición</h3>
+            </div>
+            <ul class="tags">
+              <li class="tag">Figma</li>
+              <li class="tag">Canva</li>
+              <li class="tag">Photoshop</li>
+              <li class="tag">CapCut</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--half reveal">
+            <div class="skill-card-head">
+              <span class="skill-idx mono">/office</span>
+              <h3 data-i18n="skills.office">Productividad</h3>
+            </div>
+            <ul class="tags">
+              <li class="tag">Google Docs</li>
+              <li class="tag">Google Sheets</li>
+              <li class="tag">Google Forms</li>
+              <li class="tag">Word</li>
+              <li class="tag">Excel</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--lang reveal">
+            <div class="skill-card-head">
+              <span class="skill-idx mono">/i18n</span>
+              <h3 data-i18n="skills.langs">Idiomas</h3>
+            </div>
+            <ul class="lang-list">
+              <li>
+                <span data-i18n="skills.l1">Español</span>
+                <span class="mono" data-i18n="skills.l1v">Nativo</span>
+                <span class="meter" style="--v:1"></span>
+              </li>
+              <li>
+                <span data-i18n="skills.l2">Inglés</span>
+                <span class="mono" data-i18n="skills.l2v">Avanzado · C1–C2</span>
+                <span class="meter" style="--v:.9"></span>
+              </li>
+              <li>
+                <span data-i18n="skills.l3">Italiano</span>
+                <span class="mono" data-i18n="skills.l3v">Básico</span>
+                <span class="meter" style="--v:.3"></span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--soft reveal">
+            <div class="skill-card-head">
+              <span class="skill-idx mono">/soft-skills</span>
+              <h3 data-i18n="skills.soft">Habilidades</h3>
+            </div>
+            <ul class="tags tags-soft">
+              <li class="tag" data-i18n="skills.s1">Creatividad</li>
+              <li class="tag" data-i18n="skills.s2">Rápido aprendizaje</li>
+              <li class="tag" data-i18n="skills.s3">Resolución de problemas</li>
+              <li class="tag" data-i18n="skills.s4">Comunicación escrita y oral</li>
+              <li class="tag" data-i18n="skills.s5">Gestión del tiempo</li>
+              <li class="tag" data-i18n="skills.s6">Adaptabilidad</li>
+              <li class="tag" data-i18n="skills.s7">Responsabilidad</li>
+              <li class="tag" data-i18n="skills.s8">Manejo de redes</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num mono">03</span>
+          <h2 class="section-title" id="projects-title" data-i18n="projects.title">Proyecto <em>destacado</em></h2>
+        </header>
+      </div>
+
+      <article class="feature" aria-labelledby="appointar-title">
+        <div class="container feature-inner">
+          <div class="feature-copy">
+            <p class="feature-kicker mono reveal">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span data-i18n="projects.kicker">Producto propio · Online</span>
+            </p>
+            <h3 class="feature-title reveal" id="appointar-title">Appointar</h3>
+            <p class="feature-tagline reveal" data-i18n="projects.tagline">
+              Turnos, reservas y clientes, <em>en un solo lugar.</em>
+            </p>
+            <p class="feature-desc reveal" data-i18n="projects.desc">
+              Una plataforma que desarrollé para que negocios y emprendedores gestionen sus reservas,
+              turnos y clientes sin depender del teléfono ni de planillas. Sus clientes reservan online
+              a cualquier hora, dejan la seña con Mercado Pago y suman puntos por volver.
+            </p>
+
+            <!--
+              STACK DE APPOINTAR: cuando quieras mostrar las tecnologías, quitá el comentario de este bloque
+              y dejá solo las que realmente usaste.
+            <ul class="feature-stack reveal" aria-label="Tecnologías">
+              <li>TypeScript</li><li>Angular</li><li>NestJS</li><li>PostgreSQL</li>
+            </ul>
+            -->
+
+            <div class="feature-cta reveal">
+              <a href="https://appointar.com" target="_blank" rel="noopener" class="btn btn-accent">
+                <span data-i18n="projects.visit">Visitar appointar.com</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Ilustración del producto (hecha en HTML/CSS, no es una captura) -->
+          <div class="feature-visual reveal" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar">
+                <span class="mock-dots"><i></i><i></i><i></i></span>
+                <span class="mock-url mono">appointar.com</span>
+              </div>
+              <div class="mock-body">
+                <aside class="mock-side">
+                  <span class="mock-logo"></span>
+                  <span class="mock-nav is-active"></span>
+                  <span class="mock-nav"></span>
+                  <span class="mock-nav"></span>
+                  <span class="mock-nav"></span>
+                </aside>
+                <div class="mock-main">
+                  <div class="mock-head">
+                    <span class="mock-h" data-i18n="mock.agenda">Agenda</span>
+                    <span class="mock-pill" data-i18n="mock.week">Esta semana</span>
+                  </div>
+                  <div class="mock-cal">
+                    <span class="d">L</span><span class="d">M</span><span class="d" data-i18n="mock.wed">X</span><span class="d">J</span><span class="d">V</span>
+                    <span class="slot s1"></span><span class="slot"></span><span class="slot s2"></span><span class="slot"></span><span class="slot s3"></span>
+                    <span class="slot"></span><span class="slot s2"></span><span class="slot"></span><span class="slot s1"></span><span class="slot"></span>
+                    <span class="slot s3"></span><span class="slot"></span><span class="slot s1"></span><span class="slot s2"></span><span class="slot"></span>
+                    <span class="slot"></span><span class="slot s1"></span><span class="slot"></span><span class="slot"></span><span class="slot s2"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="float-card fc-pay">
+              <span class="fc-ico"><svg class="icon"><use href="#i-card"/></svg></span>
+              <span><b data-i18n="mock.payT">Seña recibida</b><small>Mercado Pago</small></span>
+            </div>
+            <div class="float-card fc-points">
+              <span class="fc-ico fc-ico--accent"><svg class="icon"><use href="#i-star"/></svg></span>
+              <span><b>+120 pts</b><small data-i18n="mock.pointsS">Cliente frecuente</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <ul class="features-list">
+            <li class="feat reveal">
+              <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+              <h4 data-i18n="f.1t">Reservas 24/7</h4>
+              <p data-i18n="f.1d">Los clientes reservan online a cualquier hora, sin llamadas ni mensajes.</p>
+            </li>
+            <li class="feat reveal">
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+              <h4 data-i18n="f.2t">Turnos, servicios y profesionales</h4>
+              <p data-i18n="f.2d">Agenda organizada por servicio y por profesional, con disponibilidad en tiempo real.</p>
+            </li>
+            <li class="feat reveal">
+              <svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>
+              <h4 data-i18n="f.3t">Señas con Mercado Pago</h4>
+              <p data-i18n="f.3d">Integración para cobrar señas al reservar y reducir las ausencias.</p>
+            </li>
+            <li class="feat reveal">
+              <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+              <h4 data-i18n="f.4t">Gestión de clientes</h4>
+              <p data-i18n="f.4d">Toda la información de cada cliente y su historial de turnos en un mismo lugar.</p>
+            </li>
+            <li class="feat reveal">
+              <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+              <h4 data-i18n="f.5t">Puntos de fidelización</h4>
+              <p data-i18n="f.5d">Un sistema de puntos que premia a los clientes que vuelven.</p>
+            </li>
+            <li class="feat reveal">
+              <svg class="icon" aria-hidden="true"><use href="#i-layout"/></svg>
+              <h4 data-i18n="f.6t">Panel de administración</h4>
+              <p data-i18n="f.6d">Un panel para que el negocio controle su operación diaria de un vistazo.</p>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="container">
+        <div class="more-projects reveal">
+          <p data-i18n="projects.more">Más proyectos y código en mi GitHub.</p>
+          <a href="https://github.com/camilavillafane" target="_blank" rel="noopener" class="btn btn-ghost">
+            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+            <span data-i18n="projects.moreCta">Ver GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAYECTORIA ============ -->
+    <section class="section path" id="trayectoria" aria-labelledby="path-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-num mono">04</span>
+          <h2 class="section-title" id="path-title" data-i18n="path.title">Experiencia y <em>formación</em></h2>
+        </header>
+
+        <div class="path-grid">
+          <div class="path-col">
+            <h3 class="path-col-title mono" data-i18n="path.edu">Formación</h3>
+            <ol class="timeline">
+              <li class="tl-item reveal">
+                <span class="tl-date mono" data-i18n="path.e1d">Mar 2024 – 2026</span>
+                <h4 data-i18n="path.e1t">Tecnicatura en Desarrollo Web</h4>
+                <p class="tl-org">Universidad Nacional de Entre Ríos</p>
+                <ul class="tl-meta">
+                  <li class="badge badge-accent" data-i18n="path.e1b1">Graduada</li>
+                  <li class="badge" data-i18n="path.e1b2">Promedio 8.71</li>
+                  <li class="badge" data-i18n="path.e1b3">3000 horas</li>
+                </ul>
+              </li>
+              <li class="tl-item reveal">
+                <span class="tl-date mono">2020 – 2023</span>
+                <h4 data-i18n="path.e2t">Licenciatura en Sistemas</h4>
+                <p class="tl-org">Universidad Nacional de Entre Ríos</p>
+                <ul class="tl-meta"><li class="badge" data-i18n="path.e2b">Formación incompleta</li></ul>
+              </li>
+              <li class="tl-item reveal">
+                <span class="tl-date mono">2010 – 2016</span>
+                <h4 data-i18n="path.e3t">Educación Secundaria</h4>
+                <p class="tl-org">Escuela Normal D. F. Sarmiento · Concordia, E. R.</p>
+                <ul class="tl-meta"><li class="badge" data-i18n="path.e3b">Orientación en Humanidades</li></ul>
+              </li>
+            </ol>
+          </div>
+
+          <div class="path-col">
+            <h3 class="path-col-title mono" data-i18n="path.exp">Experiencia</h3>
+            <ol class="timeline">
+              <li class="tl-item reveal">
+                <span class="tl-date mono" data-i18n="path.x1d">Ago 2024 – Ago 2026</span>
+                <h4 data-i18n="path.x1t">Atención al público</h4>
+                <p class="tl-org" data-i18n="path.x1o">Comercio de diseño y moda · Concordia, E. R. · Media jornada</p>
+                <ul class="tl-list">
+                  <li data-i18n="path.x1a">Venta y atención personalizada de accesorios de diseño, indumentaria y moda.</li>
+                  <li data-i18n="path.x1b">Administración de la tienda online en Tienda Nube y de las redes sociales.</li>
+                  <li data-i18n="path.x1c">Control de stock, gestión de inventario, reposición y facturación en ARCA.</li>
+                  <li data-i18n="path.x1e">Mantenimiento del local.</li>
+                </ul>
+              </li>
+            </ol>
+
+            <h3 class="path-col-title mono path-col-title--spaced" data-i18n="path.courses">Cursos</h3>
+            <ul class="courses">
+              <li class="course reveal">
+                <span class="mono">2024</span>
+                <div><h4>English for Coders</h4><p data-i18n="path.c1">DIEC Concordia · Inglés conversacional y técnico para programadores</p></div>
+              </li>
+              <li class="course reveal">
+                <span class="mono">2024</span>
+                <div><h4>Community Manager</h4><p data-i18n="path.c2">DIEC Concordia · Gestión de redes sociales</p></div>
+              </li>
+              <li class="course reveal">
+                <span class="mono">2023</span>
+                <div><h4 data-i18n="path.c3t">Introducción a las Bases de Datos Relacionales</h4><p>TodoCode · MySQL</p></div>
+              </li>
+              <li class="course reveal">
+                <span class="mono">2020</span>
+                <div><h4 data-i18n="path.c4t">Fundamentos de la Programación</h4><p>UTN FRBA e-learning</p></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="section-num mono">05</span>
+          <h2 class="contact-title" id="contact-title" data-i18n="contact.title">¿Hablamos de tu <em>próximo proyecto?</em></h2>
+          <p class="contact-lead" data-i18n="contact.lead">
+            Estoy disponible full time para sumarme a un equipo. Escribime y te respondo a la brevedad.
+          </p>
+
+          <div class="contact-mail">
+            <a href="mailto:camivillaf07@gmail.com" class="mail-link">camivillaf07@gmail.com</a>
+            <button type="button" class="copy-btn" data-copy="camivillaf07@gmail.com" aria-label="Copiar email" data-i18n-attr="aria-label:contact.copy">
+              <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+              <span class="copy-label" data-i18n="contact.copyShort">Copiar</span>
+            </button>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:camivillaf07@gmail.com?subject=Contacto%20desde%20tu%20portfolio" class="btn btn-accent" data-i18n-attr="href:contact.mailto">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span data-i18n="contact.cta">Enviar un email</span>
+            </a>
+            <a href="https://www.linkedin.com/in/camivillaf" target="_blank" rel="noopener" class="btn btn-ghost-light">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/camilavillafane" target="_blank" rel="noopener" class="btn btn-ghost-light">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Camila Villafañe</p>
+      <p class="mono" data-i18n="footer.made">Hecho a mano con HTML, CSS y JavaScript</p>
+      <a href="#inicio" class="to-top" data-i18n="footer.top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============ ÍCONOS (sprite SVG) ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2 0 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></g></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 9h18M9 21V9"/></g></symbol>
+  </svg>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
