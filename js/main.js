@@ -9,7 +9,6 @@
 
   var EN = window.I18N_EN || {};
   var ES_EXTRA = window.I18N_ES_EXTRA || {};
-  var STORAGE_KEY = 'lang';
   var currentLang = 'es';
 
   /* ---------- Idioma ---------- */
@@ -71,7 +70,6 @@
 
   function setLang(lang, animate) {
     if (lang === currentLang) return;
-    try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
     try {
       var url = new URL(location.href);
       if (lang === 'en') url.searchParams.set('lang', 'en'); else url.searchParams.delete('lang');
@@ -86,15 +84,12 @@
     }, 220);
   }
 
+  // Siempre arranca en español. Solo abre en inglés si el link trae ?lang=en
   function initialLang() {
     try {
-      var q = new URLSearchParams(location.search).get('lang');
-      if (q === 'en' || q === 'es') return q;
-      var saved = localStorage.getItem(STORAGE_KEY);
-      if (saved === 'en' || saved === 'es') return saved;
+      if (new URLSearchParams(location.search).get('lang') === 'en') return 'en';
     } catch (e) {}
-    var nav = (navigator.language || 'es').toLowerCase();
-    return nav.indexOf('es') === 0 ? 'es' : 'en';
+    return 'es';
   }
 
   document.querySelectorAll('.lang-btn').forEach(function (b) {

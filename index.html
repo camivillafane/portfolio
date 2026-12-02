@@ -57,9 +57,7 @@
   <script>
     (function () {
       try {
-        var q = new URLSearchParams(location.search).get('lang');
-        var s = localStorage.getItem('lang');
-        var l = q || s || ((navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+        var l = new URLSearchParams(location.search).get('lang');
         if (l === 'en') {
           document.documentElement.classList.add('lang-pending');
           // Red de seguridad: si el JS principal fallara, mostramos el contenido igual
