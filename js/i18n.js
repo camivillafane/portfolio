@@ -51,6 +51,7 @@ window.I18N_EN = {
   "skills.title": "Tech & <em>skills</em>",
   "skills.front": "Frontend",
   "skills.back": "Backend",
+  "skills.mobile": "Mobile",
   "skills.db": "Data",
   "skills.filter": "Filter technologies",
   "skills.all": "All",

@@ -305,6 +305,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
 .dot-front, .skill[data-cat="front"]::before { background: #3B6FE0; }
 .dot-back, .skill[data-cat="back"]::before { background: #E0234E; }
 .dot-data, .skill[data-cat="data"]::before { background: #1FA463; }
+.dot-mobile, .skill[data-cat="mobile"]::before { background: #0EA5B7; }
 .dot-tools, .skill[data-cat="tools"]::before { background: #E8A317; }
 .dot-design, .skill[data-cat="design"]::before { background: #9B5DE5; }
 
