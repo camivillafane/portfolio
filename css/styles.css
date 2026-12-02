@@ -180,8 +180,8 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
   mask-image: radial-gradient(ellipse 70% 60% at 70% 35%, #000 20%, transparent 75%);
 }
 .hero-inner { position: relative; padding-bottom: clamp(56px, 9vh, 104px); }
-.hero-copy { width: fit-content; max-width: 100%; margin-inline: auto; }
-.hero-head { display: flex; align-items: flex-end; gap: clamp(18px, 3.2vw, 52px); margin-top: 28px; }
+.hero-copy { width: 100%; }
+.hero-head { display: flex; align-items: flex-end; justify-content: space-between; gap: clamp(18px, 3.2vw, 52px); margin-top: 28px; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 10px;
   padding: 7px 14px 7px 12px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line);
@@ -213,7 +213,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; }
   display: flex; align-items: center; gap: 14px;
 }
 .hero-role::before { content: ""; width: 36px; height: 1.5px; background: var(--ink); }
-.hero-lead { margin-top: 22px; max-width: 68em; font-size: clamp(1.02rem, 1.35vw, 1.25rem); font-size: 1.08rem; color: var(--muted); }
+.hero-lead { margin-top: 22px; max-width: none; font-size: clamp(1.02rem, 1.35vw, 1.25rem); font-size: 1.08rem; color: var(--muted); }
 .hero-lead strong { color: var(--ink); font-weight: 600; }
 .inline-link { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .inline-link:hover { color: var(--accent-ink); }
