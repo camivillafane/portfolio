@@ -35,14 +35,13 @@ window.I18N_EN = {
   "hero.ctaProjects": "See my work",
   "hero.ctaContact": "Get in touch",
   "hero.photoAlt": "Portrait of Camila Villafañe",
-  "hero.tag": "Graduated · GPA 8.71/10",
 
   /* Sobre mí */
   "about.title": "About <em>me</em>",
   "about.lead": "I'm a highly creative, self-taught person. I enjoy working with people and I reach my goals in an organized, efficient way.",
   "about.p1": "I hold a degree in <strong>Web Development</strong> (Técnica en Desarrollo Web) from Universidad Nacional de Entre Ríos, after studying part of the Information Systems program there. While studying, I worked in customer service and ran a store's online shop and social media — which taught me to think about what the people using a product actually need.",
   "about.p2": "I'm interested in building complete products, from the frontend to the database. I'm looking to join a development team where I can contribute and keep growing.",
-  "about.stat1": "Academic average",
+  "about.stat1": "Graduation year",
   "about.stat2": "Training hours",
   "about.stat3": "English",
   "about.stat4": "Availability",
@@ -87,8 +86,6 @@ window.I18N_EN = {
   "projects.stackJwt": "JWT authentication",
   "projects.shotAlt": "Appointar's home page: online appointment booking for businesses",
   "projects.visit": "Visit appointar.com",
-  "projects.more": "More projects and code on my GitHub.",
-  "projects.moreCta": "View GitHub",
 
   "mock.agenda": "Schedule",
   "mock.week": "This week",
@@ -121,7 +118,6 @@ window.I18N_EN = {
   "path.e1d": "Mar 2024 – 2026",
   "path.e1t": "Associate Degree in Web Development",
   "path.e1b1": "Graduated",
-  "path.e1b2": "GPA 8.71/10",
   "path.e1b3": "3,000 hours",
   "path.e2t": "Bachelor's in Information Systems",
   "path.e2b": "Not completed",

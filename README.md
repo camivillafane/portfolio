@@ -93,7 +93,7 @@ El idioma se elige así: primero el parámetro `?lang=en` de la URL, después lo
 | Tecnologías                         | `index.html` → sección `id="habilidades"` (cada `<li class="skill" data-cat="…">`) |
 | Appointar                           | `index.html` → sección `id="proyectos"`                                  |
 | Experiencia, formación y cursos     | `index.html` → sección `id="trayectoria"`                                |
-| Email y redes                       | Buscá `camivillaf07@gmail.com`, `linkedin.com/in/camivillaf` y `github.com/camilavillafane` y reemplazalos en todo el archivo |
+| Email y redes                       | Buscá `camivillaf07@gmail.com` y `linkedin.com/in/camivillaf` y reemplazalos en todo el archivo |
 | Colores                             | `css/styles.css` → variables en `:root` (`--accent`, `--ink`, `--paper`) |
 | Título y descripción para Google    | `<title>` y `<meta name="description">` en `index.html` (y `meta.title` / `meta.description` en `i18n.js`) |
 
